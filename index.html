@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A Rock Paper Scissors game against the computer. Pick a hand by clicking or pressing R, P or S. It keeps score and shows recent rounds on a dark, colorful screen.">
+    <title>Rock Paper Scissor Game</title>
+    <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="game">
+    <h1>Rock Paper Scissors</h1>
+
+    <section class="scoreboard" aria-label="Score">
+      <div class="score"><span>You</span><strong id="player-score">0</strong></div>
+      <div class="score"><span>Draws</span><strong id="draw-score">0</strong></div>
+      <div class="score"><span>Computer</span><strong id="computer-score">0</strong></div>
+    </section>
+
+    <section class="arena">
+      <div class="hand" id="player-hand" aria-label="Your hand">❔</div>
+      <span class="vs">VS</span>
+      <div class="hand" id="computer-hand" aria-label="Computer's hand">❔</div>
+    </section>
+
+    <p id="result" class="result" aria-live="polite">Choose your move</p>
+
+    <div class="choices">
+      <button class="choice" data-choice="rock"><span>✊</span>Rock</button>
+      <button class="choice" data-choice="paper"><span>✋</span>Paper</button>
+      <button class="choice" data-choice="scissors"><span>✌️</span>Scissors</button>
+    </div>
+    <p class="hint">Keyboard: R, P, S</p>
+
+    <h2>Recent rounds</h2>
+    <ul id="history"></ul>
+
+    <button id="reset" class="reset">Reset game</button>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
